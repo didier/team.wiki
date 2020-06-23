@@ -1,10 +1,11 @@
 # Modules
 
-During Back-end A1 I made my server.js script super long because I left all the code in that one single file. I already knew that it was possible to split up my code, but I didn’t want to take the risk of destroying my code.
+During Back-end A1 I made my server.js script super long because I left all the code in that one single file.I already knew that it was possible to split up my code, but I didn’t want to take the risk of destroying my code.
 Now that I’ve a topic to research, I decided that it would be a good time to research modules.
 
 ### What are modules?
-Modules are like chapters in a book. They are a self-contained cluster of code with one distinct functionality.  Because modules self-contained they be added in other blocks of code whenever necessary.
+
+Modules are like chapters in a book. They are a self-contained cluster of code with one distinct functionality. Because modules self-contained they be added in other blocks of code whenever necessary.
 
 ### Short history of modules
 
@@ -13,11 +14,11 @@ As time went by the demands for Javascript grew and grew so the scripts also gre
 To fix this people started to create special libraries (AMD, CommonJS) that enabled the script to be separated into multiple smaller files.
 
 This concept of separating code into multiple files went on to be to be a great success. It became a common practice to enable these libraries in scripts.
-Therefor modules were included in the big Javascript update of ES6. Now you could use modules right out of the gate with Javascript. 
+Therefor modules were included in the big Javascript update of ES6. Now you could use modules right out of the gate with Javascript.
 
 ### When to use modules?
 
-The most common use case for a default export is a module that contains a single function or a single class. With our project we decided to make a module for each big function. To keep things organised we also named the module filenames the same as the functions.  
+The most common use case for a default export is a module that contains a single function or a single class. With our project we decided to make a module for each big function. To keep things organised we also named the module filenames the same as the functions.
 
 ### Where to put modules?
 
@@ -29,7 +30,6 @@ At the top of the script you import either the full module, or or you import cer
 
 ### How to use modules?
 
-
 #### - Export
 
 Alright so let’s say you’ve made your function and put it into it’s own file.
@@ -39,8 +39,7 @@ To do this you need to put this at the bottom at the page:
 
 Export {function}
 
-
-#### - Import 
+#### - Import
 
 Next is importing that function into another file. To do this you need to import the modules at the top of the page. To do this you need to put the following code: import {function}
 
@@ -56,6 +55,7 @@ const function message(name) {
 export{message}
 
 ```
+
 Next we'll import it in another file:
 
 ```
@@ -72,13 +72,12 @@ Now the file will output the following once the file is loaded into a browser:
 
 ### Summery
 
-To wrap it all up, modules are simply just files that contain one or more functions that accomplish a specific goal. They help to maintain the overall code readable by separating the code into multiple files. You can export the functions and import those functions in other files. 
+To wrap it all up, modules are simply just files that contain one or more functions that accomplish a specific goal. They help to maintain the overall code readable by separating the code into multiple files. You can export the functions and import those functions in other files.
 
 ### Sources:
 
-* MDN. (2020, June 17). JavaScript modules. Retrieved June 20, 2020, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
+- MDN. (2020, June 17). JavaScript modules. Retrieved June 20, 2020, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
 
-* ExploringJS. (n.d.). Modules. Retrieved June 20, 2020, from https://exploringjs.com/es6/ch_modules.html
+- ExploringJS. (n.d.). Modules. Retrieved June 20, 2020, from https://exploringjs.com/es6/ch_modules.html
 
-* Muntaner, L. (2019, November 24). How to use Modules in JavaScript - JavaScript In Plain English. Retrieved June 20, 2020, from https://medium.com/javascript-in-plain-english/javascript-modules-for-beginners-56939088f7d9
-
+- Muntaner, L. (2019, November 24). How to use Modules in JavaScript - JavaScript In Plain English. Retrieved June 20, 2020, from https://medium.com/javascript-in-plain-english/javascript-modules-for-beginners-56939088f7d9

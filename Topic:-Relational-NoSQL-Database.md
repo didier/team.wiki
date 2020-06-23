@@ -98,10 +98,10 @@ When a user logs in, and navigates to their chat screen, they will see the messa
 }
 ```
 
-Each `message` in the `messages` array holds the content of the chat message and its sender's user ID. This way, when we request the data, we will be able to see who sent what. This user ID is then used to query the `users` collection to fetch data like their first and last name. This is also how chats are made visually distinguishable without CSS. Without CSS, messages are prepended with the sender's name.
+Each `message` in the `messages` array holds the content of the chat message and its sender's user ID. This way, when we request the data, we will be able to see who sent what. This user ID is then used to query the `users` collection to fetch data like their first and last name. This is also how chats are made visually distinguishable without CSS. Without CSS, messages are prepended with the sender's name. For more information, please see [my article on how I implemented progressive enhancement within the app](https://github.com/didiercatz/bt/wiki/A2).
 
 ### Conclusion
 
-Even though MongoDB does not serve a relational architecture in its NoSQL database, I've been able to implement some relational behaviour by sending along references to other documents. All that was left to do is the query those documents when their respective data is needed. Et voila, relational database behaviour on a non-relational database!
+Even though MongoDB does not serve a relational architecture in its NoSQL database, I've been able to implement some relational behaviour by sending along references to other documents. All that was left to do is the query those documents when their respective data is needed. _Et voilà_, relational database behaviour in a non-relational database!
 
 <cite> Didier Catz <cite>
