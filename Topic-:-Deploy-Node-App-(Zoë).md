@@ -25,7 +25,8 @@ Door `||` te gebruiken kun je alsnog een een eigen port aangeven. `||` staat voo
 
 ### Procfile
 Maak een nieuwe file aan genaamd `Procfile` en plak het volgende erin:   
-`web: node <naam van server file>`  
+`web: node <naam van server file>`
+  
 In ons project is dat dus    
 `web: node index.js`  
 Dit is belangrijk want Heroku moet weten welk command uitgevoerd moet worden om je app te starten.
