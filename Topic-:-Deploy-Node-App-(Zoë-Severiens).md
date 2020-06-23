@@ -80,6 +80,12 @@ Op heroku.com _ga naar je app > Settings > Reveal config var > vul de KEY en VAL
 
 ---
 
+## Conclusie
+Beide hostingplatformen zijn prima platformen om je node applicatie op te deployen. Het ligt er dan ook aan met wat voor project ik bezig ben om een keuze te kunnen maken tussen deze twee. Glitch is goed te doen wanneer je een project hebt dat niet al te groot en ingewikkeld in elkaar zit, ik heb ook gemerkt dat het heel erg lang duurde om de app te deployen aangezien er veel files in zaten. Voor applicaties die groter en ingewikkelder zijn zou ik kiezen voor Heroku, vooral als je van plan bent veel met GitHub je code te pushen en pullen via de terminal.
+
+***
+
+
 ### Bronnen
 
 _FreeCodeCamp. (2018, 29 augustus). How to deploy a NodeJS app to Heroku from Github (without installing Heroku on your machine). Geraadpleegd op 23 juni 2020, van https://www.freecodecamp.org/news/how-to-deploy-a-nodejs-app-to-heroku-from-github-without-installing-heroku-on-your-machine-433bec770efe/_
