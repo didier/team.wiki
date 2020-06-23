@@ -2,5 +2,5 @@
 
 Here you'll find all of the topics we've been researching.
 
-### Modules by Max Hauser:
-[Research about modules](https://github.com/didiercatz/team/wiki/Topic:-Modules)
+## Topic Research and Understanding
+- [Topic: Modules (Max Hauser)](https://github.com/didiercatz/team/wiki/Topic:-Modules)
