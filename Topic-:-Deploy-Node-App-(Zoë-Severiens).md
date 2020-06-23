@@ -14,7 +14,8 @@ Als laatst verander je `.env_sample` naar `.env`, je ziet nu ook een klein slotj
 
 **Pros**
 
-- Het is een web editor in de browser, nadat je je code gedeployed hebt kun je deze direct editen in Glitch
+- Het is een web editor in de browser, nadat je je code gedeployed hebt kun je deze direct ook editen in Glitch
+* Het deployen zelf is niet moeilijk
 
 **Cons**
 
