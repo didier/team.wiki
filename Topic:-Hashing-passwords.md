@@ -27,7 +27,8 @@ There are a few popular tools that you can implement in your project to hash pas
 ## bcrypt
 bcrypt is currently the defacto secure standard for password hashing. It’s derived from the Blowfish block cipher which, to generate the hash, uses look up tables which are initiated in memory. This means a certain amount of memory space needs to be used before a hash can be generated. This can be done on CPU, but when using the power of GPU it will become a lot more cumbersome due to memory restrictions. Bcrypt has been around for 14 years, based on a cipher which has been around for over 20 years. It’s been well vetted and tested and hence considered the standard for password hashing. (Kauffman, L, 2013). 
 
-Bcrypt is popular because it's slower than other password hashing tools. Hashing passwords slower is saver, because for hackers it's much easier to hack the hasher at a higher speed than at a lower speed. 
+Bcrypt is popular because it's slower than other password hashing tools. Hashing passwords slower is saver, because it's not possible for a computer to guess all the possibilities the hashing happens on a slower tempo.
+
 
 ## How to implement bcrypt in your Node.js project
 
