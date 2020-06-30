@@ -25,7 +25,9 @@ A pepper is a secret value (a key) which is used to turn the hash into a HMAC (T
 There are a few popular tools that you can implement in your project to hash passwords for you. The most common and standard one is bcrypt. 
 
 ## bcrypt
-bcrypt is currently the defacto secure standard for password hashing. It’s derived from the Blowfish block cipher which, to generate the hash, uses look up tables which are initiated in memory. This means a certain amount of memory space needs to be used before a hash can be generated. This can be done on CPU, but when using the power of GPU it will become a lot more cumbersome due to memory restrictions. Bcrypt has been around for 14 years, based on a cipher which has been around for over 20 years. It’s been well vetted and tested and hence considered the standard for password hashing. (Kauffman, L, 2013).
+bcrypt is currently the defacto secure standard for password hashing. It’s derived from the Blowfish block cipher which, to generate the hash, uses look up tables which are initiated in memory. This means a certain amount of memory space needs to be used before a hash can be generated. This can be done on CPU, but when using the power of GPU it will become a lot more cumbersome due to memory restrictions. Bcrypt has been around for 14 years, based on a cipher which has been around for over 20 years. It’s been well vetted and tested and hence considered the standard for password hashing. (Kauffman, L, 2013). 
+
+Bcrypt is popular because it's slower than other password hashing tools. Hashing passwords slower is saver, because for hackers it's much easier to hack the hasher at a higher speed than at a lower speed. 
 
 ## How to implement bcrypt in your Node.js project
 
@@ -46,3 +48,7 @@ Oracle. (n.d.). Password Hashing. Password Hashing, Oracle Docs. Retrieved June 
 Kauffman, L. (2013, September 5). About Secure Password Hashing « Stack Exchange Security Blog. Retrieved June 20, from 2020 Security.Blogoverflow.Com. https://security.blogoverflow.com/2013/09/about-secure-password-hashing/#:%7E:text=Passwords%20should%20be%20hashed%20with,providing%20most%20security%20is%20bcrypt.
 
 Arias, D. (2018, May 31). Hashing in Action: Understanding bcrypt. Auth0. Retrieved June 20, 2020, from https://auth0.com/blog/hashing-in-action-understanding-bcrypt/
+
+Seytonic. (2016, December 16). Password Hashing, Salts, Peppers | Explained! YouTube. Retrieved on June 22, 2020 from https://www.youtube.com/watch?v=--tnZMuoK3E
+
+Chris Courses. (2017, May 24). Hashing Passwords | Node Authentication Tutorial – Part 3. YouTube. Retrieved on June 22, 2020 from  https://www.youtube.com/watch?v=lMSM-95XH2E&t=36s
